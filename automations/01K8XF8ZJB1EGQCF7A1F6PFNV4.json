@@ -1,0 +1,141 @@
+{
+  "version": "2",
+  "flowTitle": "Registration Webhook Handler",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "suburb": {
+            "type": "string",
+            "description": "Input for suburb"
+          },
+          "plan_id": {
+            "type": "string",
+            "description": "Input for plan_id"
+          },
+          "province": {
+            "type": "string",
+            "description": "Input for province"
+          },
+          "full_name": {
+            "type": "string",
+            "description": "Input for full_name"
+          },
+          "payment_ref": {
+            "type": "string",
+            "description": "Input for payment_ref"
+          },
+          "address_line": {
+            "type": "string",
+            "description": "Input for address_line"
+          },
+          "otp_verified": {
+            "type": "string",
+            "description": "Input for otp_verified"
+          },
+          "phone_number": {
+            "type": "string",
+            "description": "Input for phone_number"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-abcd-ef0123456789",
+      "valid": false,
+      "displayName": "Create Customer Record",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@reg01": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"full_name\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@reg01"
+            },
+            "@reg02": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"phone_number\"] }}"
+              },
+              "rank": "1",
+              "fieldId": "@reg02"
+            },
+            "@reg03": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"address_line\"] }}"
+              },
+              "rank": "2",
+              "fieldId": "@reg03"
+            },
+            "@reg04": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"suburb\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@reg04"
+            },
+            "@reg06": {
+              "data": {
+                "value": "ver_verified"
+              },
+              "rank": "6",
+              "fieldId": "@reg06"
+            },
+            "@reg07": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"plan_id\"] }}"
+              },
+              "rank": "4",
+              "fieldId": "@reg07"
+            },
+            "@reg08": {
+              "data": {
+                "value": "pay_pending"
+              },
+              "rank": "7",
+              "fieldId": "@reg08"
+            },
+            "@reg09": {
+              "data": {
+                "value": "{{ trigger[\"body\"][\"payment_ref\"] }}"
+              },
+              "rank": "5",
+              "fieldId": "@reg09"
+            },
+            "@reg10": {
+              "data": {
+                "value": "svc_pending"
+              },
+              "rank": "8",
+              "fieldId": "@reg10"
+            }
+          },
+          "content": "{{ trigger[\"body\"][\"full_name\"] }} - {{ trigger[\"body\"][\"phone_number\"] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "sugMa6o67DH6eKio"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "sugMa6o67DH6eKio": {
+      "id": "sugMa6o67DH6eKio",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

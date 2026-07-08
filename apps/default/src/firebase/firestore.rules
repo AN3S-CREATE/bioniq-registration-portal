@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Plans are read-only for clients
+    match /plans_active/{doc} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // Transactions can be read/written (prototype - tighten for production)
+    match /transactions/{doc} {
+      allow read, write: if true;
+    }
+    
+    // User services can be read/written
+    match /users_services/{doc} {
+      allow read, write: if true;
+    }
+    
+    // CSAT feedback
+    match /csat/{doc} {
+      allow read, write: if true;
+    }
+  }
+}

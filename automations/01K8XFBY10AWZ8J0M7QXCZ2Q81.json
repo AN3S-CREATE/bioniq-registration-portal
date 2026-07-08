@@ -1,0 +1,145 @@
+{
+  "version": "2",
+  "flowTitle": "CSAT Collection Flow",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "stars": {
+            "type": "number"
+          },
+          "account_id": {
+            "type": "string",
+            "description": "Input for account_id"
+          },
+          "phone_number": {
+            "type": "string",
+            "description": "Input for phone_number"
+          },
+          "customer_name": {
+            "type": "string",
+            "description": "Input for customer_name"
+          },
+          "feedback_text": {
+            "type": "string",
+            "description": "Input for feedback_text"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b8901234-5678-90ab-cdef-012345678901",
+      "valid": true,
+      "displayName": "Check Rating",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "c9012345-6789-0abc-def0-123456789012",
+          "valid": true,
+          "displayName": "Low Rating (< 4 stars)",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_is_not_empty",
+                        "id": "444a421a-750c-4c04-935b-f52700661eda",
+                        "data": "{{ trigger[\"body\"][\"account_id\"] }}",
+                        "comparator": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "d0123456-789a-bcde-f012-3456789abcde",
+              "valid": false,
+              "displayName": "Create Support Ticket",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "task.create",
+                "input": {
+                  "fields": {
+                    "@tkt01": {
+                      "data": {
+                        "value": "{{ trigger[\"body\"][\"customer_name\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@tkt01"
+                    },
+                    "@tkt02": {
+                      "data": {
+                        "value": "{{ trigger[\"body\"][\"phone_number\"] }}"
+                      },
+                      "rank": "1",
+                      "fieldId": "@tkt02"
+                    },
+                    "@tkt03": {
+                      "data": {
+                        "value": "{{ trigger[\"body\"][\"account_id\"] }}"
+                      },
+                      "rank": "2",
+                      "fieldId": "@tkt03"
+                    },
+                    "@tkt04": {
+                      "data": {
+                        "value": "pri_high"
+                      },
+                      "rank": "3",
+                      "fieldId": "@tkt04"
+                    },
+                    "@tkt05": {
+                      "data": {
+                        "value": "sta_new"
+                      },
+                      "rank": "4",
+                      "fieldId": "@tkt05"
+                    },
+                    "@tkt06": {
+                      "data": {
+                        "value": "{{ trigger[\"body\"][\"stars\"] }}"
+                      },
+                      "rank": "5",
+                      "fieldId": "@tkt06"
+                    }
+                  },
+                  "content": "Low CSAT - {{ trigger[\"body\"][\"customer_name\"] }} - {{ trigger[\"body\"][\"stars\"] }} stars",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "XojRvryg8Va4jZQS"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "XojRvryg8Va4jZQS": {
+      "id": "XojRvryg8Va4jZQS",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

@@ -1,0 +1,2539 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+        "text": {
+          "ops": [
+            {
+              "insert": "Customer Registrations"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "b2c3d4e5-f678-9012-3456-7890abcdef01",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Demo Registration - Sarah Nkosi",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQN4X7K2M",
+              "@reg01": "Sarah Nkosi",
+              "@reg02": "+27 82 123 4567",
+              "@reg03": "25 Robertson St",
+              "@reg04": "Clubville",
+              "@reg05": {
+                "type": "Select",
+                "optionId": "prov_mp"
+              },
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "plan_fibre_100",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "demo_abc123xyz"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b810da7b-30d7-4910-b955-c1a747637d72",
+            "text": {
+              "ops": [
+                {
+                  "insert": "A - 1"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "A",
+              "@reg02": "1",
+              "@reg03": "u",
+              "@reg04": "K",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNOESBLZ"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7772ea38-e750-4a90-b161-1f91c422dbc4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "A - 1"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNF05YS4",
+              "@reg01": "A",
+              "@reg02": "1",
+              "@reg03": "u",
+              "@reg04": "K",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNDQJ4YS"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "72c04374-a7b6-4f85-aaf5-d7fa0a6a2d95",
+            "text": {
+              "ops": [
+                {
+                  "insert": "d - 6"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNXD39RX",
+              "@reg01": "d",
+              "@reg02": "6",
+              "@reg03": "e",
+              "@reg04": "rf",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "a7890123-4567-890a-bcde-f01234567890",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQN0M8ZTH"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "4d57ca32-81dd-4ba0-8083-7e6c2ca38c40",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQN06OJ6C"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e8725870-b212-4fef-99c4-bf7d0fc1acb4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNTJ2LXY"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "91a3a7ba-8af0-48d7-a601-224d979f1119",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQN4ON9IZ"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "25a017b5-ef36-41b4-a625-00586ed82e31",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNI712PF"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ac8ba8cb-03a8-4e95-90c5-70d1394579e1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNU4IUDD"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3f0c1ba8-4891-4000-a2e3-9c5a11e08933",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNEIFSIO"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8d4a67ea-7340-4d2a-8bce-fb3ee55ca520",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "a7890123-4567-890a-bcde-f01234567890",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNYBYKMN"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c8739d6a-4f36-42aa-9c93-00a24120044f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "a7890123-4567-890a-bcde-f01234567890",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNANARGB"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3dd5e661-3ab7-4e98-8482-7bb341571232",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "a7890123-4567-890a-bcde-f01234567890",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNEFLPY0"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bdfdeca7-1dee-432b-b7e1-9dd9ac99d061",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNLNBQSL",
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "a7890123-4567-890a-bcde-f01234567890",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNDOVUC7"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6a87b917-d242-4747-997e-1db7fa4b61bb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - s"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNDTXBZ2",
+              "@reg01": "s",
+              "@reg02": "s",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNFZ8Q9Y"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7a24666f-e469-46e4-8fb2-a7f4fad7051b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - 6"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "6",
+              "@reg03": "f",
+              "@reg04": "a",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQN8WZ2JT"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "af20322c-0645-47f7-8af6-45d070e1f0ff",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - 6"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "s",
+              "@reg02": "6",
+              "@reg03": "f",
+              "@reg04": "a",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNTNWO97"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "abfb3574-1493-4de1-b7cf-bb91242162b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "s - 6"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNOQ8E1U",
+              "@reg01": "s",
+              "@reg02": "6",
+              "@reg03": "f",
+              "@reg04": "a",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNMIPTWQ"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "eb85a292-0583-404e-ba2f-affd1eb20960",
+            "text": {
+              "ops": [
+                {
+                  "insert": "d - d"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNVHC59C",
+              "@reg01": "d",
+              "@reg02": "d",
+              "@reg03": "g",
+              "@reg04": "g",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQN5GMJCN"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "339c2994-9575-490b-83c6-796f49a0e2ae",
+            "text": {
+              "ops": [
+                {
+                  "insert": "45 - 5"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNOL59WN",
+              "@reg01": "45",
+              "@reg02": "5",
+              "@reg03": ";",
+              "@reg04": "7",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "a7890123-4567-890a-bcde-f01234567890",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNVDSAV5"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e55647a6-0455-4076-ad49-df0f39280793",
+            "text": {
+              "ops": [
+                {
+                  "insert": "v - 415"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "v",
+              "@reg02": "415",
+              "@reg03": "t",
+              "@reg04": "l",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQN40B0Z9"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "920de733-52bd-4f5e-b320-381e42dac1d5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "v - 415"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNKHG5LS",
+              "@reg01": "v",
+              "@reg02": "415",
+              "@reg03": "t",
+              "@reg04": "l",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNYI3KZE"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6f166680-d84c-4bde-a0f6-0588f51c52e8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "g - g"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNFUZNUA",
+              "@reg01": "g",
+              "@reg02": "g",
+              "@reg03": "h",
+              "@reg04": "k",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNQWOHCX"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a08d6324-a0e8-442d-88ca-4e4d5c62ad60",
+            "text": {
+              "ops": [
+                {
+                  "insert": "h - h"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNRLI93V",
+              "@reg01": "h",
+              "@reg02": "h",
+              "@reg03": "i",
+              "@reg04": "i",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNMRVZTQ"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "42c588ab-c0af-4813-9f6f-ba62b40b99d8",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Test - 0823025126"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "Test",
+              "@reg02": "0823025126",
+              "@reg03": "36a Dr Beyers Naude",
+              "@reg04": "Middelburg, Mpumalanga",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQN4BSRJE"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "50e5d57e-c2e7-4870-99db-9510d7f3a462",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Test - 0823025126"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "Test",
+              "@reg02": "0823025126",
+              "@reg03": "36a Dr Beyers Naude",
+              "@reg04": "Middelburg, Mpumalanga",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNB99FO3"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "21cce120-273e-41f5-880f-ca8937209422",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Test - 0823025126"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_pending"
+              },
+              "@reg01": "Test",
+              "@reg02": "0823025126",
+              "@reg03": "36a Dr Beyers Naude",
+              "@reg04": "Middelburg, Mpumalanga",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_pending"
+              },
+              "@reg09": "BQNI7AC0I"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "44cb76b6-bb72-4386-bce5-572a1050c75a",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Test - 0823025126"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQNSDOBVR",
+              "@reg01": "Test",
+              "@reg02": "0823025126",
+              "@reg03": "36a Dr Beyers Naude",
+              "@reg04": "Middelburg, Mpumalanga",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "d4e5f678-9012-3456-7890-abcdef012345",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNFWIZ2C"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "ee1f5061-e620-4695-8620-9d2db80d8804",
+            "text": {
+              "ops": [
+                {
+                  "insert": "test - 1233124252"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@reg10": {
+                "type": "Select",
+                "optionId": "svc_active"
+              },
+              "@reg11": "BQN9JMQLK",
+              "@reg01": "test",
+              "@reg02": "1233124252",
+              "@reg03": "36a Dr Beyers Naude",
+              "@reg04": "Middelburg, Mpumalanga",
+              "@reg06": {
+                "type": "Select",
+                "optionId": "ver_verified"
+              },
+              "@reg07": "e5f67890-1234-5678-90ab-cdef01234567",
+              "@reg08": {
+                "type": "Select",
+                "optionId": "pay_paid"
+              },
+              "@reg09": "BQNPODA49"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@reg01": {
+            "id": "/attributes/@reg01",
+            "fieldPath": "/attributes/@reg01",
+            "rank": "z"
+          },
+          "/attributes/@reg02": {
+            "id": "/attributes/@reg02",
+            "fieldPath": "/attributes/@reg02",
+            "rank": "zV"
+          },
+          "/attributes/@reg03": {
+            "id": "/attributes/@reg03",
+            "fieldPath": "/attributes/@reg03",
+            "rank": "zk"
+          },
+          "/attributes/@reg04": {
+            "id": "/attributes/@reg04",
+            "fieldPath": "/attributes/@reg04",
+            "rank": "zs"
+          },
+          "/attributes/@reg05": {
+            "id": "/attributes/@reg05",
+            "fieldPath": "/attributes/@reg05",
+            "rank": "zw"
+          },
+          "/attributes/@reg06": {
+            "id": "/attributes/@reg06",
+            "fieldPath": "/attributes/@reg06",
+            "rank": "zy"
+          },
+          "/attributes/@reg07": {
+            "id": "/attributes/@reg07",
+            "fieldPath": "/attributes/@reg07",
+            "rank": "zz"
+          },
+          "/attributes/@reg08": {
+            "id": "/attributes/@reg08",
+            "fieldPath": "/attributes/@reg08",
+            "rank": "zzV"
+          },
+          "/attributes/@reg09": {
+            "id": "/attributes/@reg09",
+            "fieldPath": "/attributes/@reg09",
+            "rank": "zzk"
+          },
+          "/attributes/@reg10": {
+            "id": "/attributes/@reg10",
+            "fieldPath": "/attributes/@reg10",
+            "rank": "zzs"
+          },
+          "/attributes/@reg11": {
+            "id": "/attributes/@reg11",
+            "fieldPath": "/attributes/@reg11",
+            "rank": "zzw"
+          },
+          "/attributes/@reg12": {
+            "id": "/attributes/@reg12",
+            "fieldPath": "/attributes/@reg12",
+            "rank": "zzy"
+          },
+          "8c7a6cc1-25a2-44b9-b989-87a39d5a0ecb": {
+            "id": "8c7a6cc1-25a2-44b9-b989-87a39d5a0ecb",
+            "fieldPath": "/attributes/@reg13",
+            "rank": "zzz"
+          },
+          "77a94dfa-47bf-4570-9ee0-d296a28b7e9c": {
+            "id": "77a94dfa-47bf-4570-9ee0-d296a28b7e9c",
+            "fieldPath": "/attributes/@reg14",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@reg01": {
+            "id": "/attributes/@reg01",
+            "fieldPath": "/attributes/@reg01",
+            "rank": "z"
+          },
+          "/attributes/@reg02": {
+            "id": "/attributes/@reg02",
+            "fieldPath": "/attributes/@reg02",
+            "rank": "zV"
+          },
+          "/attributes/@reg03": {
+            "id": "/attributes/@reg03",
+            "fieldPath": "/attributes/@reg03",
+            "rank": "zk"
+          },
+          "/attributes/@reg04": {
+            "id": "/attributes/@reg04",
+            "fieldPath": "/attributes/@reg04",
+            "rank": "zs"
+          },
+          "/attributes/@reg05": {
+            "id": "/attributes/@reg05",
+            "fieldPath": "/attributes/@reg05",
+            "rank": "zw"
+          },
+          "/attributes/@reg06": {
+            "id": "/attributes/@reg06",
+            "fieldPath": "/attributes/@reg06",
+            "rank": "zy"
+          },
+          "/attributes/@reg07": {
+            "id": "/attributes/@reg07",
+            "fieldPath": "/attributes/@reg07",
+            "rank": "zz"
+          },
+          "/attributes/@reg08": {
+            "id": "/attributes/@reg08",
+            "fieldPath": "/attributes/@reg08",
+            "rank": "zzV"
+          },
+          "/attributes/@reg09": {
+            "id": "/attributes/@reg09",
+            "fieldPath": "/attributes/@reg09",
+            "rank": "zzk"
+          },
+          "/attributes/@reg10": {
+            "id": "/attributes/@reg10",
+            "fieldPath": "/attributes/@reg10",
+            "rank": "zzs"
+          },
+          "/attributes/@reg11": {
+            "id": "/attributes/@reg11",
+            "fieldPath": "/attributes/@reg11",
+            "rank": "zzw"
+          },
+          "/attributes/@reg12": {
+            "id": "/attributes/@reg12",
+            "fieldPath": "/attributes/@reg12",
+            "rank": "zzy"
+          },
+          "552481b6-f7c8-41cd-b633-9f9da7c8a95c": {
+            "id": "552481b6-f7c8-41cd-b633-9f9da7c8a95c",
+            "fieldPath": "/attributes/@reg13",
+            "rank": "zzz"
+          },
+          "4c3b1abc-4159-4a11-8ae3-226b41c2a50e": {
+            "id": "4c3b1abc-4159-4a11-8ae3-226b41c2a50e",
+            "fieldPath": "/attributes/@reg14",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@reg01": {
+            "id": "/attributes/@reg01",
+            "fieldPath": "/attributes/@reg01",
+            "rank": "z"
+          },
+          "/attributes/@reg02": {
+            "id": "/attributes/@reg02",
+            "fieldPath": "/attributes/@reg02",
+            "rank": "zV"
+          },
+          "/attributes/@reg03": {
+            "id": "/attributes/@reg03",
+            "fieldPath": "/attributes/@reg03",
+            "rank": "zk"
+          },
+          "/attributes/@reg04": {
+            "id": "/attributes/@reg04",
+            "fieldPath": "/attributes/@reg04",
+            "rank": "zs"
+          },
+          "/attributes/@reg05": {
+            "id": "/attributes/@reg05",
+            "fieldPath": "/attributes/@reg05",
+            "rank": "zw"
+          },
+          "/attributes/@reg06": {
+            "id": "/attributes/@reg06",
+            "fieldPath": "/attributes/@reg06",
+            "rank": "zy"
+          },
+          "/attributes/@reg07": {
+            "id": "/attributes/@reg07",
+            "fieldPath": "/attributes/@reg07",
+            "rank": "zz"
+          },
+          "/attributes/@reg08": {
+            "id": "/attributes/@reg08",
+            "fieldPath": "/attributes/@reg08",
+            "rank": "zzV"
+          },
+          "/attributes/@reg09": {
+            "id": "/attributes/@reg09",
+            "fieldPath": "/attributes/@reg09",
+            "rank": "zzk"
+          },
+          "/attributes/@reg10": {
+            "id": "/attributes/@reg10",
+            "fieldPath": "/attributes/@reg10",
+            "rank": "zzs"
+          },
+          "/attributes/@reg11": {
+            "id": "/attributes/@reg11",
+            "fieldPath": "/attributes/@reg11",
+            "rank": "zzw"
+          },
+          "/attributes/@reg12": {
+            "id": "/attributes/@reg12",
+            "fieldPath": "/attributes/@reg12",
+            "rank": "zzy"
+          },
+          "50f1b1ba-77db-4fb6-95cd-eb3dd8ffc742": {
+            "id": "50f1b1ba-77db-4fb6-95cd-eb3dd8ffc742",
+            "fieldPath": "/attributes/@reg13",
+            "rank": "zzz"
+          },
+          "9782be0a-4c76-448d-98ce-bb1b3e8b9ca9": {
+            "id": "9782be0a-4c76-448d-98ce-bb1b3e8b9ca9",
+            "fieldPath": "/attributes/@reg14",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@reg01": {
+            "id": "/attributes/@reg01",
+            "fieldPath": "/attributes/@reg01",
+            "rank": "z"
+          },
+          "/attributes/@reg02": {
+            "id": "/attributes/@reg02",
+            "fieldPath": "/attributes/@reg02",
+            "rank": "zV"
+          },
+          "/attributes/@reg03": {
+            "id": "/attributes/@reg03",
+            "fieldPath": "/attributes/@reg03",
+            "rank": "zk"
+          },
+          "/attributes/@reg04": {
+            "id": "/attributes/@reg04",
+            "fieldPath": "/attributes/@reg04",
+            "rank": "zs"
+          },
+          "/attributes/@reg05": {
+            "id": "/attributes/@reg05",
+            "fieldPath": "/attributes/@reg05",
+            "rank": "zw"
+          },
+          "/attributes/@reg06": {
+            "id": "/attributes/@reg06",
+            "fieldPath": "/attributes/@reg06",
+            "rank": "zy"
+          },
+          "/attributes/@reg07": {
+            "id": "/attributes/@reg07",
+            "fieldPath": "/attributes/@reg07",
+            "rank": "zz"
+          },
+          "/attributes/@reg08": {
+            "id": "/attributes/@reg08",
+            "fieldPath": "/attributes/@reg08",
+            "rank": "zzV"
+          },
+          "/attributes/@reg09": {
+            "id": "/attributes/@reg09",
+            "fieldPath": "/attributes/@reg09",
+            "rank": "zzk"
+          },
+          "/attributes/@reg10": {
+            "id": "/attributes/@reg10",
+            "fieldPath": "/attributes/@reg10",
+            "rank": "zzs"
+          },
+          "/attributes/@reg11": {
+            "id": "/attributes/@reg11",
+            "fieldPath": "/attributes/@reg11",
+            "rank": "zzw"
+          },
+          "/attributes/@reg12": {
+            "id": "/attributes/@reg12",
+            "fieldPath": "/attributes/@reg12",
+            "rank": "zzy"
+          },
+          "ee017a77-f07c-4b8e-86d1-f126ba5956bf": {
+            "id": "ee017a77-f07c-4b8e-86d1-f126ba5956bf",
+            "fieldPath": "/attributes/@reg13",
+            "rank": "zzz"
+          },
+          "0a6e1689-2c4f-425c-b83c-3c4b338104a1": {
+            "id": "0a6e1689-2c4f-425c-b83c-3c4b338104a1",
+            "fieldPath": "/attributes/@reg14",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@reg01": {
+            "id": "/attributes/@reg01",
+            "fieldPath": "/attributes/@reg01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@reg02": {
+            "id": "/attributes/@reg02",
+            "fieldPath": "/attributes/@reg02",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@reg03": {
+            "id": "/attributes/@reg03",
+            "fieldPath": "/attributes/@reg03",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@reg04": {
+            "id": "/attributes/@reg04",
+            "fieldPath": "/attributes/@reg04",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@reg05": {
+            "id": "/attributes/@reg05",
+            "fieldPath": "/attributes/@reg05",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@reg06": {
+            "id": "/attributes/@reg06",
+            "fieldPath": "/attributes/@reg06",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@reg07": {
+            "id": "/attributes/@reg07",
+            "fieldPath": "/attributes/@reg07",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@reg08": {
+            "id": "/attributes/@reg08",
+            "fieldPath": "/attributes/@reg08",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@reg09": {
+            "id": "/attributes/@reg09",
+            "fieldPath": "/attributes/@reg09",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@reg10": {
+            "id": "/attributes/@reg10",
+            "fieldPath": "/attributes/@reg10",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@reg11": {
+            "id": "/attributes/@reg11",
+            "fieldPath": "/attributes/@reg11",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@reg12": {
+            "id": "/attributes/@reg12",
+            "fieldPath": "/attributes/@reg12",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "06f22da5-d1fc-4bee-b410-88ea3226a17c": {
+            "id": "06f22da5-d1fc-4bee-b410-88ea3226a17c",
+            "fieldPath": "/attributes/@reg13",
+            "rank": "zzz"
+          },
+          "c3507e16-9818-4cb8-bfe7-adb1ab9d27d1": {
+            "id": "c3507e16-9818-4cb8-bfe7-adb1ab9d27d1",
+            "fieldPath": "/attributes/@reg14",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@reg01": {
+            "id": "/attributes/@reg01",
+            "fieldPath": "/attributes/@reg01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@reg02": {
+            "id": "/attributes/@reg02",
+            "fieldPath": "/attributes/@reg02",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@reg03": {
+            "id": "/attributes/@reg03",
+            "fieldPath": "/attributes/@reg03",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@reg04": {
+            "id": "/attributes/@reg04",
+            "fieldPath": "/attributes/@reg04",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@reg05": {
+            "id": "/attributes/@reg05",
+            "fieldPath": "/attributes/@reg05",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@reg06": {
+            "id": "/attributes/@reg06",
+            "fieldPath": "/attributes/@reg06",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@reg07": {
+            "id": "/attributes/@reg07",
+            "fieldPath": "/attributes/@reg07",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@reg08": {
+            "id": "/attributes/@reg08",
+            "fieldPath": "/attributes/@reg08",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@reg09": {
+            "id": "/attributes/@reg09",
+            "fieldPath": "/attributes/@reg09",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@reg10": {
+            "id": "/attributes/@reg10",
+            "fieldPath": "/attributes/@reg10",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@reg11": {
+            "id": "/attributes/@reg11",
+            "fieldPath": "/attributes/@reg11",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@reg12": {
+            "id": "/attributes/@reg12",
+            "fieldPath": "/attributes/@reg12",
+            "rank": "zzy",
+            "hidden": false
+          },
+          "890ec94f-6994-4600-8898-7e3917d99823": {
+            "id": "890ec94f-6994-4600-8898-7e3917d99823",
+            "fieldPath": "/attributes/@reg13",
+            "rank": "zzz"
+          },
+          "c9c5ef5b-96ed-4e33-bd4a-ffb621247fa9": {
+            "id": "c9c5ef5b-96ed-4e33-bd4a-ffb621247fa9",
+            "fieldPath": "/attributes/@reg14",
+            "rank": "zzzV"
+          }
+        }
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "04f73508-66a2-4125-bc65-8b9dc1fc62d9": {
+            "id": "04f73508-66a2-4125-bc65-8b9dc1fc62d9",
+            "fieldPath": "/attributes/@reg13",
+            "rank": "z"
+          },
+          "b934cfad-910a-46ec-82bb-195835d26b65": {
+            "id": "b934cfad-910a-46ec-82bb-195835d26b65",
+            "fieldPath": "/attributes/@reg14",
+            "rank": "zV"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@reg10": {
+        "type": "Select",
+        "displayName": "Service Status",
+        "options": {
+          "svc_pending": {
+            "id": "svc_pending",
+            "name": "Pending Activation",
+            "color": "#A3A6AD",
+            "rank": "0"
+          },
+          "svc_active": {
+            "id": "svc_active",
+            "name": "Active",
+            "color": "#52AD20",
+            "rank": "1"
+          },
+          "svc_failed": {
+            "id": "svc_failed",
+            "name": "Activation Failed",
+            "color": "#E5020A",
+            "rank": "2"
+          }
+        }
+      },
+      "@reg11": {
+        "type": "string",
+        "displayName": "Account ID"
+      },
+      "@reg01": {
+        "type": "string",
+        "displayName": "Full Name"
+      },
+      "@reg12": {
+        "type": "DateTime",
+        "title": "Registration Date"
+      },
+      "@reg02": {
+        "type": "string",
+        "displayName": "Phone Number"
+      },
+      "@reg13": {
+        "type": "string",
+        "displayName": "Email"
+      },
+      "@reg03": {
+        "type": "string",
+        "displayName": "Address Line"
+      },
+      "@reg14": {
+        "type": "string",
+        "displayName": "ownerId"
+      },
+      "@reg04": {
+        "type": "string",
+        "displayName": "Suburb"
+      },
+      "@reg05": {
+        "type": "Select",
+        "displayName": "Province",
+        "options": {
+          "prov_gp": {
+            "id": "prov_gp",
+            "name": "Gauteng",
+            "color": "#3B5998",
+            "rank": "0"
+          },
+          "prov_wc": {
+            "id": "prov_wc",
+            "name": "Western Cape",
+            "color": "#52AD20",
+            "rank": "1"
+          },
+          "prov_kzn": {
+            "id": "prov_kzn",
+            "name": "KwaZulu-Natal",
+            "color": "#3B5998",
+            "rank": "2"
+          },
+          "prov_mp": {
+            "id": "prov_mp",
+            "name": "Mpumalanga",
+            "color": "#52AD20",
+            "rank": "3"
+          },
+          "prov_fs": {
+            "id": "prov_fs",
+            "name": "Free State",
+            "color": "#3B5998",
+            "rank": "4"
+          },
+          "prov_lp": {
+            "id": "prov_lp",
+            "name": "Limpopo",
+            "color": "#52AD20",
+            "rank": "5"
+          },
+          "prov_nw": {
+            "id": "prov_nw",
+            "name": "North West",
+            "color": "#3B5998",
+            "rank": "6"
+          },
+          "prov_nc": {
+            "id": "prov_nc",
+            "name": "Northern Cape",
+            "color": "#52AD20",
+            "rank": "7"
+          },
+          "prov_ec": {
+            "id": "prov_ec",
+            "name": "Eastern Cape",
+            "color": "#3B5998",
+            "rank": "8"
+          }
+        }
+      },
+      "@reg06": {
+        "type": "Select",
+        "displayName": "Verification Status",
+        "options": {
+          "ver_pending": {
+            "id": "ver_pending",
+            "name": "Pending OTP",
+            "color": "#A3A6AD",
+            "rank": "0"
+          },
+          "ver_verified": {
+            "id": "ver_verified",
+            "name": "Verified",
+            "color": "#52AD20",
+            "rank": "1"
+          },
+          "ver_failed": {
+            "id": "ver_failed",
+            "name": "Failed",
+            "color": "#E5020A",
+            "rank": "2"
+          }
+        }
+      },
+      "@reg07": {
+        "type": "string",
+        "displayName": "Selected Plan ID"
+      },
+      "@reg08": {
+        "type": "Select",
+        "displayName": "Payment Status",
+        "options": {
+          "pay_pending": {
+            "id": "pay_pending",
+            "name": "Pending",
+            "color": "#A3A6AD",
+            "rank": "0"
+          },
+          "pay_paid": {
+            "id": "pay_paid",
+            "name": "Paid",
+            "color": "#52AD20",
+            "rank": "1"
+          },
+          "pay_failed": {
+            "id": "pay_failed",
+            "name": "Failed",
+            "color": "#E5020A",
+            "rank": "2"
+          }
+        }
+      },
+      "@reg09": {
+        "type": "string",
+        "displayName": "Payment Reference"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📢"
+    }
+  }
+}

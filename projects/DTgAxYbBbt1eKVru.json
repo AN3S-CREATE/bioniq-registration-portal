@@ -1,0 +1,1044 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c3d4e5f6-7890-1234-5678-90abcdef0123",
+        "text": {
+          "ops": [
+            {
+              "insert": "Service Plans Catalog"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "d4e5f678-9012-3456-7890-abcdef012345",
+            "text": {
+              "ops": [
+                {
+                  "insert": "50 Mbps Fibre Home",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@pln01": 50,
+              "@pln02": 499,
+              "@pln03": {
+                "type": "Select",
+                "optionId": "med_fibre"
+              },
+              "@pln04": {
+                "type": "Select",
+                "optionId": "seg_res"
+              },
+              "@pln05": {
+                "type": "Select",
+                "optionId": "con_mtm"
+              },
+              "@pln06": {
+                "type": "Select",
+                "optionId": "act_yes"
+              },
+              "@pln07": "Uncapped • Unshaped • Unthrottled"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "e5f67890-1234-5678-90ab-cdef01234567",
+            "text": {
+              "ops": [
+                {
+                  "insert": "100 Mbps Fibre Home",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@pln01": 100,
+              "@pln02": 699,
+              "@pln03": {
+                "type": "Select",
+                "optionId": "med_fibre"
+              },
+              "@pln04": {
+                "type": "Select",
+                "optionId": "seg_res"
+              },
+              "@pln05": {
+                "type": "Select",
+                "optionId": "con_mtm"
+              },
+              "@pln06": {
+                "type": "Select",
+                "optionId": "act_yes"
+              },
+              "@pln07": "Uncapped • Unshaped • Unthrottled"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "f6789012-3456-7890-abcd-ef0123456789",
+            "text": {
+              "ops": [
+                {
+                  "insert": "200 Mbps Fibre Home",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@pln01": 200,
+              "@pln02": 899,
+              "@pln03": {
+                "type": "Select",
+                "optionId": "med_fibre"
+              },
+              "@pln04": {
+                "type": "Select",
+                "optionId": "seg_res"
+              },
+              "@pln05": {
+                "type": "Select",
+                "optionId": "con_mtm"
+              },
+              "@pln06": {
+                "type": "Select",
+                "optionId": "act_yes"
+              },
+              "@pln07": "Uncapped • Unshaped • Unthrottled • Priority Support"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a7890123-4567-890a-bcde-f01234567890",
+            "text": {
+              "ops": [
+                {
+                  "insert": "25 Mbps Wireless Home",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@pln01": 25,
+              "@pln02": 399,
+              "@pln03": {
+                "type": "Select",
+                "optionId": "med_wireless"
+              },
+              "@pln04": {
+                "type": "Select",
+                "optionId": "seg_res"
+              },
+              "@pln05": {
+                "type": "Select",
+                "optionId": "con_mtm"
+              },
+              "@pln06": {
+                "type": "Select",
+                "optionId": "act_yes"
+              },
+              "@pln07": "Uncapped • Fast Setup"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@pln01": {
+            "id": "/attributes/@pln01",
+            "fieldPath": "/attributes/@pln01",
+            "rank": "z"
+          },
+          "/attributes/@pln02": {
+            "id": "/attributes/@pln02",
+            "fieldPath": "/attributes/@pln02",
+            "rank": "zV"
+          },
+          "/attributes/@pln03": {
+            "id": "/attributes/@pln03",
+            "fieldPath": "/attributes/@pln03",
+            "rank": "zk"
+          },
+          "/attributes/@pln04": {
+            "id": "/attributes/@pln04",
+            "fieldPath": "/attributes/@pln04",
+            "rank": "zs"
+          },
+          "/attributes/@pln05": {
+            "id": "/attributes/@pln05",
+            "fieldPath": "/attributes/@pln05",
+            "rank": "zw"
+          },
+          "/attributes/@pln06": {
+            "id": "/attributes/@pln06",
+            "fieldPath": "/attributes/@pln06",
+            "rank": "zy"
+          },
+          "/attributes/@pln07": {
+            "id": "/attributes/@pln07",
+            "fieldPath": "/attributes/@pln07",
+            "rank": "zz"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@pln01": {
+            "id": "/attributes/@pln01",
+            "fieldPath": "/attributes/@pln01",
+            "rank": "z"
+          },
+          "/attributes/@pln02": {
+            "id": "/attributes/@pln02",
+            "fieldPath": "/attributes/@pln02",
+            "rank": "zV"
+          },
+          "/attributes/@pln03": {
+            "id": "/attributes/@pln03",
+            "fieldPath": "/attributes/@pln03",
+            "rank": "zk"
+          },
+          "/attributes/@pln04": {
+            "id": "/attributes/@pln04",
+            "fieldPath": "/attributes/@pln04",
+            "rank": "zs"
+          },
+          "/attributes/@pln05": {
+            "id": "/attributes/@pln05",
+            "fieldPath": "/attributes/@pln05",
+            "rank": "zw"
+          },
+          "/attributes/@pln06": {
+            "id": "/attributes/@pln06",
+            "fieldPath": "/attributes/@pln06",
+            "rank": "zy"
+          },
+          "/attributes/@pln07": {
+            "id": "/attributes/@pln07",
+            "fieldPath": "/attributes/@pln07",
+            "rank": "zz"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@pln01": {
+            "id": "/attributes/@pln01",
+            "fieldPath": "/attributes/@pln01",
+            "rank": "z"
+          },
+          "/attributes/@pln02": {
+            "id": "/attributes/@pln02",
+            "fieldPath": "/attributes/@pln02",
+            "rank": "zV"
+          },
+          "/attributes/@pln03": {
+            "id": "/attributes/@pln03",
+            "fieldPath": "/attributes/@pln03",
+            "rank": "zk"
+          },
+          "/attributes/@pln04": {
+            "id": "/attributes/@pln04",
+            "fieldPath": "/attributes/@pln04",
+            "rank": "zs"
+          },
+          "/attributes/@pln05": {
+            "id": "/attributes/@pln05",
+            "fieldPath": "/attributes/@pln05",
+            "rank": "zw"
+          },
+          "/attributes/@pln06": {
+            "id": "/attributes/@pln06",
+            "fieldPath": "/attributes/@pln06",
+            "rank": "zy"
+          },
+          "/attributes/@pln07": {
+            "id": "/attributes/@pln07",
+            "fieldPath": "/attributes/@pln07",
+            "rank": "zz"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@pln01": {
+            "id": "/attributes/@pln01",
+            "fieldPath": "/attributes/@pln01",
+            "rank": "z"
+          },
+          "/attributes/@pln02": {
+            "id": "/attributes/@pln02",
+            "fieldPath": "/attributes/@pln02",
+            "rank": "zV"
+          },
+          "/attributes/@pln03": {
+            "id": "/attributes/@pln03",
+            "fieldPath": "/attributes/@pln03",
+            "rank": "zk"
+          },
+          "/attributes/@pln04": {
+            "id": "/attributes/@pln04",
+            "fieldPath": "/attributes/@pln04",
+            "rank": "zs"
+          },
+          "/attributes/@pln05": {
+            "id": "/attributes/@pln05",
+            "fieldPath": "/attributes/@pln05",
+            "rank": "zw"
+          },
+          "/attributes/@pln06": {
+            "id": "/attributes/@pln06",
+            "fieldPath": "/attributes/@pln06",
+            "rank": "zy"
+          },
+          "/attributes/@pln07": {
+            "id": "/attributes/@pln07",
+            "fieldPath": "/attributes/@pln07",
+            "rank": "zz"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@pln01": {
+            "id": "/attributes/@pln01",
+            "fieldPath": "/attributes/@pln01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@pln02": {
+            "id": "/attributes/@pln02",
+            "fieldPath": "/attributes/@pln02",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@pln03": {
+            "id": "/attributes/@pln03",
+            "fieldPath": "/attributes/@pln03",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@pln04": {
+            "id": "/attributes/@pln04",
+            "fieldPath": "/attributes/@pln04",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@pln05": {
+            "id": "/attributes/@pln05",
+            "fieldPath": "/attributes/@pln05",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@pln06": {
+            "id": "/attributes/@pln06",
+            "fieldPath": "/attributes/@pln06",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@pln07": {
+            "id": "/attributes/@pln07",
+            "fieldPath": "/attributes/@pln07",
+            "rank": "zz",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@pln01": {
+            "id": "/attributes/@pln01",
+            "fieldPath": "/attributes/@pln01",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@pln02": {
+            "id": "/attributes/@pln02",
+            "fieldPath": "/attributes/@pln02",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@pln03": {
+            "id": "/attributes/@pln03",
+            "fieldPath": "/attributes/@pln03",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@pln04": {
+            "id": "/attributes/@pln04",
+            "fieldPath": "/attributes/@pln04",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@pln05": {
+            "id": "/attributes/@pln05",
+            "fieldPath": "/attributes/@pln05",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@pln06": {
+            "id": "/attributes/@pln06",
+            "fieldPath": "/attributes/@pln06",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@pln07": {
+            "id": "/attributes/@pln07",
+            "fieldPath": "/attributes/@pln07",
+            "rank": "zz",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@pln01": {
+        "type": "number",
+        "displayName": "Speed (Mbps)",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@pln02": {
+        "type": "number",
+        "displayName": "Price (ZAR)",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "currency",
+          "config": {
+            "type": "standard",
+            "code": "ZAR"
+          }
+        }
+      },
+      "@pln03": {
+        "type": "Select",
+        "displayName": "Medium",
+        "options": {
+          "med_fibre": {
+            "id": "med_fibre",
+            "name": "Fibre",
+            "color": "#3B5998",
+            "rank": "0"
+          },
+          "med_wireless": {
+            "id": "med_wireless",
+            "name": "Wireless",
+            "color": "#52AD20",
+            "rank": "1"
+          }
+        }
+      },
+      "@pln04": {
+        "type": "Select",
+        "displayName": "Segment",
+        "options": {
+          "seg_res": {
+            "id": "seg_res",
+            "name": "Residential",
+            "color": "#3B5998",
+            "rank": "0"
+          },
+          "seg_biz": {
+            "id": "seg_biz",
+            "name": "Business",
+            "color": "#52AD20",
+            "rank": "1"
+          }
+        }
+      },
+      "@pln05": {
+        "type": "Select",
+        "displayName": "Contract Type",
+        "options": {
+          "con_mtm": {
+            "id": "con_mtm",
+            "name": "Month-to-Month",
+            "color": "#52AD20",
+            "rank": "0"
+          },
+          "con_12m": {
+            "id": "con_12m",
+            "name": "12 Months",
+            "color": "#3B5998",
+            "rank": "1"
+          },
+          "con_24m": {
+            "id": "con_24m",
+            "name": "24 Months",
+            "color": "#A3A6AD",
+            "rank": "2"
+          }
+        }
+      },
+      "@pln06": {
+        "type": "Select",
+        "displayName": "Active",
+        "options": {
+          "act_yes": {
+            "id": "act_yes",
+            "name": "Yes",
+            "color": "#52AD20",
+            "rank": "0"
+          },
+          "act_no": {
+            "id": "act_no",
+            "name": "No",
+            "color": "#E5020A",
+            "rank": "1"
+          }
+        }
+      },
+      "@pln07": {
+        "type": "string",
+        "displayName": "Features"
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "🎯"
+    }
+  }
+}

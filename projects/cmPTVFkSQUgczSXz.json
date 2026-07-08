@@ -1,0 +1,793 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "088e81bb-c060-4333-9273-21336fab3093",
+        "text": {
+          "ops": [
+            {
+              "insert": "TASKS.md"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "14d78457-6a5e-41e4-8cbd-4971b104a800",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Done",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d8c56848-141d-4d8c-9ad1-51d2f99aa4f1",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2026-07-08 07:40 UTC - Build completed: 5 steps done",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": true,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "bcd9ef69-6378-42f0-b395-1942395e882d",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Build completed: 5 steps done",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "936a9829-488a-44a6-9e75-93c38b1d6bb7",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Steps completed:",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "fb60cd8f-ec8c-46b0-97cd-65eaea0d1542",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Add ownerId field to ",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "Customer Registrations",
+                              "attributes": {
+                                "link": "https://www.taskade.com/d/sugMa6o67DH6eKio"
+                              }
+                            },
+                            {
+                              "insert": " project",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "97e99a78-4c36-4ddb-a422-f05c36366993",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Wrap App in GenesisAuth for user identity",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "229eb5aa-af14-4eca-9b64-db576c211e8a",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Update OneClickDemo to write registrations with ownerId",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "c7ac6383-a73f-4a49-affb-df6095ad233e",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Enable per-user data privacy via enable_private_per_user_data",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "9e2e18ca-224a-4ca3-90ac-36ad790be274",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Verify build compiles and privacy is active",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "9c73d448-0e8c-423a-b1ef-655ff6674588",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Projects: ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Coverage Database",
+                          "attributes": {
+                            "link": "https://www.taskade.com/d/R8QZWNrSYiPKLbyA"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Support Tickets",
+                          "attributes": {
+                            "link": "https://www.taskade.com/d/XojRvryg8Va4jZQS"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Service Plans Catalog",
+                          "attributes": {
+                            "link": "https://www.taskade.com/d/DTgAxYbBbt1eKVru"
+                          }
+                        },
+                        {
+                          "insert": ", Customer Registrations",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "bf2a3717-805f-4689-a1da-36b76a9fb63b",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Agents: ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Bioniq Onboarding Assistant",
+                          "attributes": {
+                            "link": "https://www.taskade.com/agent/01K8XF8C7E8VQVZJBYHK98KS5B"
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "c85d4958-a394-428c-be14-57f061d81b0c",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Flows: ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "CSAT Collection Flow",
+                          "attributes": {
+                            "link": "https://www.taskade.com/flows/01K8XFBY10AWZ8J0M7QXCZ2Q81"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Payment Confirmation Flow",
+                          "attributes": {
+                            "link": "https://www.taskade.com/flows/01K8XFAF125170YS6AS585ASGA"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Registration Webhook Handler",
+                          "attributes": {
+                            "link": "https://www.taskade.com/flows/01K8XF8ZJB1EGQCF7A1F6PFNV4"
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "96a3d793-1afe-4d9b-823a-5feec2a1cef7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2026-07-08 07:14 UTC - Build completed: 5 steps done",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": true,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "4162854c-cff4-4ff7-9c77-2c247a8a0e9e",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Build completed: 5 steps done",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "c8b8b57e-471e-470b-a939-0bcf93ae7525",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Steps completed:",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "ab6c3501-5505-486c-9dec-f4eb77f2f12e",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Add email state and input field to verify step",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "6c04cf83-f5e0-41a8-98b4-bccc175848be",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Create sendEmailReceipt function using notify.email action",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "582c404e-6630-48cf-9608-c3c878885b92",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Add Email Receipt button to complete screen",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "dd38f040-d8ca-4da7-97a3-cc3af6d958cb",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Update PDF receipt to include email field",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "1b6bd78f-2ea1-4c02-8256-66878013f0bd",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Verify code compiles and demo email sending from chat",
+                              "attributes": {}
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": null
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "39cd7eaf-0abe-490e-b380-4905349aa6d5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Projects: ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Coverage Database",
+                          "attributes": {
+                            "link": "https://www.taskade.com/d/R8QZWNrSYiPKLbyA"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Support Tickets",
+                          "attributes": {
+                            "link": "https://www.taskade.com/d/XojRvryg8Va4jZQS"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Service Plans Catalog",
+                          "attributes": {
+                            "link": "https://www.taskade.com/d/DTgAxYbBbt1eKVru"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Customer Registrations",
+                          "attributes": {
+                            "link": "https://www.taskade.com/d/sugMa6o67DH6eKio"
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "fb353ac0-e1c2-49f9-bfd5-f1e767bdc61b",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Agents: ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Bioniq Onboarding Assistant",
+                          "attributes": {
+                            "link": "https://www.taskade.com/agent/01K8XF8C7E8VQVZJBYHK98KS5B"
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "471ac2f1-f76b-4ebc-ad55-002768b86ce6",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Flows: ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "CSAT Collection Flow",
+                          "attributes": {
+                            "link": "https://www.taskade.com/flows/01K8XFBY10AWZ8J0M7QXCZ2Q81"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Payment Confirmation Flow",
+                          "attributes": {
+                            "link": "https://www.taskade.com/flows/01K8XFAF125170YS6AS585ASGA"
+                          }
+                        },
+                        {
+                          "insert": ", ",
+                          "attributes": {}
+                        },
+                        {
+                          "insert": "Registration Webhook Handler",
+                          "attributes": {
+                            "link": "https://www.taskade.com/flows/01K8XF8ZJB1EGQCF7A1F6PFNV4"
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": null
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "06b86eeb-6d66-45f2-964d-b209247cd6df",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Knowledge",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🎓"
+    },
+    "coverImageType": "background",
+    "background": {
+      "data": {
+        "value": "bg-random"
+      },
+      "type": "default"
+    }
+  },
+  "pinnedAt": "2026-07-08T07:14:15.380Z"
+}

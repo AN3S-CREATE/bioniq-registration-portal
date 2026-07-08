@@ -1,0 +1,198 @@
+{
+  "version": "2",
+  "flowTitle": "Payment Confirmation Flow",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "description": "Input for status"
+          },
+          "account_id": {
+            "type": "string",
+            "description": "Input for account_id"
+          },
+          "payment_ref": {
+            "type": "string",
+            "description": "Input for payment_ref"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b2c3d4e5-f678-9012-3456-7890abcdef01",
+      "valid": false,
+      "displayName": "Find Customer by Payment Ref",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "tasks.find",
+        "input": {
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "sugMa6o67DH6eKio"
+          },
+          "rowsToReturn": "first_matching_row"
+        }
+      }
+    },
+    {
+      "name": "c3d4e5f6-7890-1234-5678-90abcdef0123",
+      "valid": true,
+      "displayName": "Check Payment Status",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "d4e5f678-9012-3456-7890-abcdef012345",
+          "valid": true,
+          "displayName": "Payment Successful",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "f7ab027d-4396-46e2-8c8c-1559866a0ab5",
+                        "data": "{{ trigger[\"body\"][\"status\"] }}",
+                        "comparator": "paid"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "e5f67890-1234-5678-90ab-cdef01234567",
+              "valid": false,
+              "displayName": "Update to Paid & Active",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@reg08": {
+                      "data": {
+                        "value": "pay_paid"
+                      },
+                      "rank": "0",
+                      "fieldId": "@reg08"
+                    },
+                    "@reg10": {
+                      "data": {
+                        "value": "svc_active"
+                      },
+                      "rank": "1",
+                      "fieldId": "@reg10"
+                    },
+                    "@reg11": {
+                      "data": {
+                        "value": "{{ trigger[\"body\"][\"account_id\"] }}"
+                      },
+                      "rank": "2",
+                      "fieldId": "@reg11"
+                    }
+                  },
+                  "nodeId": "{{ b2c3d4e5-f678-9012-3456-7890abcdef01[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "sugMa6o67DH6eKio"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "f6789012-3456-7890-abcd-ef0123456789",
+          "valid": true,
+          "displayName": "Payment Failed",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "36a8ed0f-872f-49cd-bf9c-925fafb185f7",
+                        "data": "{{ trigger[\"body\"][\"status\"] }}",
+                        "comparator": "failed"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "a7890123-4567-890a-bcde-f01234567890",
+              "valid": false,
+              "displayName": "Update to Failed",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@reg08": {
+                      "data": {
+                        "value": "pay_failed"
+                      },
+                      "rank": "0",
+                      "fieldId": "@reg08"
+                    },
+                    "@reg10": {
+                      "data": {
+                        "value": "svc_pending"
+                      },
+                      "rank": "1",
+                      "fieldId": "@reg10"
+                    }
+                  },
+                  "nodeId": "{{ b2c3d4e5-f678-9012-3456-7890abcdef01[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "sugMa6o67DH6eKio"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "sugMa6o67DH6eKio": {
+      "id": "sugMa6o67DH6eKio",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}
