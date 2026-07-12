@@ -1,8 +1,15 @@
-import type {
-  LogFunction,
-  LoggerEntryInput,
-  SpaceAppLogLifecycleData,
-} from '@taskade/parade-shared';
+export type LogLevel = 'info' | 'warn' | 'error' | 'debug';
+export interface LoggerEntryInput {
+  level: LogLevel;
+  message: string;
+  data?: any;
+}
+export interface SpaceAppLogLifecycleData {
+  code: string;
+  message: string;
+  stack?: string;
+}
+export type LogFunction = (entry: LoggerEntryInput) => void;
 import * as React from 'react';
 import { ErrorBoundary as ReactErrorBoundary } from 'react-error-boundary';
 
